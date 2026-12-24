@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Saathi</string>
+    <string name="accessibility_service_label">Saathi Smart Control (साथी)</string>
+    <string name="accessibility_service_description">केवल आपकी अनुमति और पुष्टि के बाद अन्य ऐप्स में टैप, स्क्रॉल और टाइप करने में मदद करता है। यह पासवर्ड या बैंक विवरण कभी नहीं पढ़ता। (Helps tap, scroll, and type only when you confirm. Never reads passwords or banking details.)</string>
+    <string name="reminder_channel_name">Saathi Reminders (रिमाइंडर)</string>
+    <string name="reminder_channel_desc">समय पर रिमाइंडर अलर्ट के लिए सूचनाएँ (Timed reminder alerts)</string>
+</resources>
